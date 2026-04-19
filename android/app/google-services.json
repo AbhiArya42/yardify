@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369126077056",
+    "project_id": "bookingyard-574f5",
+    "storage_bucket": "bookingyard-574f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369126077056:android:95caa35a0209c70d4e6c65",
+        "android_client_info": {
+          "package_name": "com.example.bookingyard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqyppX0XLu957yfanxXSkE6jpl3ijHp-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
