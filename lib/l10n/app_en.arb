@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "welcomeMessage": "Welcome to BookingYard!",
+  "@welcomeMessage": {
+    "description": "Welcome banner heading text"
+  },
+  "searchPlaceholder": "Search for backyards...",
+  "noInternet": "No internet connection.",
+  "retry": "Retry"
+}

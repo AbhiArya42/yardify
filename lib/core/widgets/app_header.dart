@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:bookingyard/core/theme/app_colors.dart';
-import 'package:bookingyard/core/theme/theme_mode_provider.dart';
-import 'package:bookingyard/features/location/presentation/providers/location_provider.dart';
-import 'package:bookingyard/features/location/presentation/widgets/location_bottom_sheet.dart';
-import 'package:bookingyard/features/auth/presentation/providers/auth_state_provider.dart';
-import 'package:bookingyard/features/notifications/presentation/screens/notifications_screen.dart';
-import 'package:bookingyard/features/profile/presentation/screens/guest_profile_screen.dart';
+import 'package:bookingyard/shared/providers/theme_provider.dart';
+import 'package:bookingyard/features/location/providers/location_provider.dart';
+import 'package:bookingyard/features/location/widgets/location_bottom_sheet.dart';
+import 'package:bookingyard/features/auth/providers/auth_state_provider.dart';
+import 'package:go_router/go_router.dart';
 
 
 
@@ -131,19 +130,9 @@ class AppHeader extends ConsumerWidget {
                     final auth = ref.read(authStateProvider).value;
 
                     if (auth != null) {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (_) => const NotificationsScreen(),
-                        ),
-                      );
+                      context.push('/notifications');
                     } else {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (_) => const GuestProfileScreen(),
-                        ),
-                      );
+                      context.push('/profile/guest');
                     }
                   },
                   child: Icon(

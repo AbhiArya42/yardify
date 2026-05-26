@@ -1,0 +1,7 @@
+{
+  "@@locale": "fr",
+  "welcomeMessage": "Bienvenue sur BookingYard !",
+  "searchPlaceholder": "Rechercher des arrière-cours...",
+  "noInternet": "Pas de connexion internet.",
+  "retry": "Réessayer"
+}
